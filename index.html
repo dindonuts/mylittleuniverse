@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MY LITTLE UNIVERSE</title>
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+
+  <header>
+    <p id="greeting">Hello, lovely</p>
+    <h1>MY LITTLE UNIVERSE <span class="twinkle" aria-hidden="true">✨</span></h1>
+    <p>A little space for everything I create.</p>
+    <p id="date"></p>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#favorites">Favorites</a>
+      <a href="#recent">Recently added</a>
+      <button id="motion" type="button"></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Welcome to My Little Universe!</h2>
+        <p>All my little projects, dreams, and creations in one place.</p>
+        <a class="btn" href="#collection">See my websites</a>
+      </div>
+      <img src="assets/images/moon.svg" alt="A crescent moon wearing a pink bow among clouds and stars" width="240" height="200">
+    </section>
+
+    <dl id="stats"></dl>
+
+    <section id="collection">
+      <h2>Website collection</h2>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search by name or description" aria-label="Search websites">
+        <select id="status" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="active">Active</option>
+          <option value="coming-soon">Coming soon</option>
+          <option value="inactive">Inactive</option>
+        </select>
+        <select id="sort" aria-label="Sort websites">
+          <option value="az">Name A to Z</option>
+          <option value="za">Name Z to A</option>
+          <option value="new">Newest first</option>
+        </select>
+        <button id="reset" type="button">Reset filters</button>
+      </div>
+      <div id="categories" role="group" aria-label="Filter by category"></div>
+      <p id="notice" role="status"></p>
+      <div id="cards" class="grid"></div>
+    </section>
+
+    <section id="favorites">
+      <h2>Favorites</h2>
+      <div id="favList" class="grid"></div>
+    </section>
+
+    <section id="recent">
+      <h2>Recently added</h2>
+      <div id="recentList" class="grid"></div>
+    </section>
+  </main>
+
+  <footer>Made with ♡ in my little universe.</footer>
+  <noscript>Please turn on JavaScript to see your websites.</noscript>
+
+  <script src="websites.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
