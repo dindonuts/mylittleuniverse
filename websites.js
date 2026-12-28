@@ -30,4 +30,13 @@ const websites = [
     icon: "🌙",
     status: "active"
   }
+   {
+    id: "noadspdf",
+    name: "No Ads PDF",
+    description: "Your PDFs.",
+    url: "https://dindonuts.github.io/noadspdf/",
+    category: "Productivity",
+    icon: "📕",
+    status: "active"
+  }
 ];
