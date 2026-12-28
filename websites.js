@@ -29,7 +29,7 @@ const websites = [
     category: "Islamic Learning",
     icon: "🌙",
     status: "active"
-  }
+  },
    {
     id: "noadspdf",
     name: "No Ads PDF",
