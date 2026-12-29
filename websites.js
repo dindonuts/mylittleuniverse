@@ -47,5 +47,14 @@ const websites = [
     category: "Survival",
     icon: "🦜",
     status: "active"
+  },
+   {
+    id: "sirah",
+    name: "Sirah Nabi",
+    description: "Kisah 25 Nabi Al-Quran & Hadist",
+    url: "https://dindonuts.github.io/sirah/",
+    category: "Islamic Learning",
+    icon: "♥️",
+    status: "active"
   }
 ];
