@@ -45,7 +45,7 @@ const websites = [
     description: "Basic life skills",
     url: "https://dindonuts.github.io/junglesua/",
     category: "Survival",
-    icon: "🌳",
+    icon: "🦜",
     status: "active"
   }
 ];
