@@ -38,5 +38,14 @@ const websites = [
     category: "Productivity",
     icon: "📕",
     status: "active"
+  },
+   {
+    id: "junglesua",
+    name: "Jungle Survival Academy",
+    description: "Basic life skills",
+    url: "https://dindonuts.github.io/junglesua/",
+    category: "Survival",
+    icon: "🌳",
+    status: "active"
   }
 ];
